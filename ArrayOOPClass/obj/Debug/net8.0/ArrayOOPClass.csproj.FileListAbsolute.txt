@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\bin\Debug\net8.0\ArrayOOPClass.exe
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\bin\Debug\net8.0\ArrayOOPClass.deps.json
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\bin\Debug\net8.0\ArrayOOPClass.runtimeconfig.json
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\bin\Debug\net8.0\ArrayOOPClass.dll
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\bin\Debug\net8.0\ArrayOOPClass.pdb
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.AssemblyInfo.cs
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.dll
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\refint\ArrayOOPClass.dll
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.pdb
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ArrayOOPClass.genruntimeconfig.cache
+C:\Users\user\Desktop\C#\ArrayOOPClass\ArrayOOPClass\ArrayOOPClass\obj\Debug\net8.0\ref\ArrayOOPClass.dll
